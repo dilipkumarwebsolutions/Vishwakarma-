@@ -1,0 +1,6 @@
+{
+  "name": "Shri Vishwakarma Hardware",
+  "description": "Premium business website for Shri Vishwakarma Hardware & Electrical.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

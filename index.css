@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #121212;
+  --color-charcoal-light: #1E1E1E;
+  --color-gold: #D4AF37;
+  --color-gold-light: #F3E5AB;
+  --color-copper: #B87333;
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Playfair Display', serif;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-charcoal-light/60 backdrop-blur-md border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.5)];
+  }
+  .glass-card {
+    @apply bg-charcoal-light/40 backdrop-blur-sm border border-white/5 hover:border-gold/30 transition-all duration-300;
+  }
+  .text-gradient {
+    @apply bg-gradient-to-r from-gold via-gold-light to-copper bg-clip-text text-transparent;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-charcoal);
+  color: white;
+}
+
+body {
+  overflow-x: hidden;
+}
